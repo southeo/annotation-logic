@@ -1,7 +1,7 @@
 name: Build
 permissions:
   contents: write
-  security-events: read
+  security-events: write
 on:
   push:
     branches:
